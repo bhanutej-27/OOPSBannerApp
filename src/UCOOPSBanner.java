@@ -1,4 +1,4 @@
-public class OOPSBannerApp {
+public class UCOOPSBanner {
 
     /**
      * CharacterPatternMap – Inner class for storing character-to-pattern mappings
